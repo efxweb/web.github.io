@@ -1,0 +1,3 @@
+Colocá acá las imágenes del portfolio (JPG o WebP, formato 4:3, ideal 1200 px de ancho o menos y menos de 300 KB cada una).
+Ejemplo de nombre: proyecto-1.jpg
+Después, agregá cada proyecto en portfolio.js.
